@@ -33,4 +33,6 @@ await page.goto('https://www.globalsqa.com/demo-site/select-dropdown-menu/')
 // await page.waitForTimeout('2000')
 const Dropdownoption=await page.locator('//select[@fdprocessedid="p8dg3s"]/option')
 await expect(Dropdownoption).toHaveCount(249)
+await expect(Dropdownoption).not.toHaveCount(250)
+
 })
